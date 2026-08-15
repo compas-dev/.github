@@ -1,30 +1,76 @@
-## COMPAS
+<div align="center">
 
-COMPAS is an open source toolbox for developing computational solutions in AEC.
-It provides a base framework and a collection of extensions related to specific AEC-related tasks, problems, processes...
+<a href="https://compas.dev/">
+  <img src="https://raw.githubusercontent.com/compas-dev/compas-dev.github.io/main/src/assets/compas_default.png" alt="COMPAS logo" width="360">
+</a>
 
-The base framework consists of
+### Open-source computational infrastructure for Architecture, Engineering, Fabrication, and Construction
 
-* a main library;
-* bindings for CGAL, libigl, OCC, gmsh, and ShapeOp;
-* UI and visualisation packages;
-* CAD integrations for Rhino/GH and Blender; and
-* a collection of developer tools.
+Build reusable computational workflows for architecture, engineering, fabrication, and construction.
 
-COMPAS is Python-based and platform and CAD-software independent.
-The simplest way to get started with COMPAS is to install the "meta package" `compas_framework` in a virtual environment with `pip`.
+
+[![Website](https://img.shields.io/badge/website-compas.dev-0092D2)](https://compas.dev) ·
+[![Documentation](https://img.shields.io/badge/docs-latest-0092D2)](https://compas.dev/compas/latest) ·
+[![Forum](https://img.shields.io/discourse/topics?server=https%3A%2F%2Fforum.compas-framework.org)](https://forum.compas-framework.org) ·
+[![Mission Control](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcompas.dev%2Fmission-control%2Fdata.json&amp;query=%24.repos.length&amp;label=mission%20control&amp;suffix=%20repos&amp;color=0092D2&amp;logo=github&amp;logoColor=white)](https://compas.dev/mission-control)
+
+</div>
+
+---
+
+COMPAS is a Python-based framework for computational research and collaboration in the built environment.
+
+It gives researchers, engineers, designers, and fabricators a shared foundation for developing computational methods independently of any particular CAD system—and for turning those methods into reusable, interoperable tools.
+
+With COMPAS, you can:
+
+- build geometric and topological models with extensible data structures;
+- move structured data reliably between scripts, applications, and collaborators;
+- use the same computational logic in Python, Rhino, Grasshopper, and Blender;
+- connect to high-performance libraries such as CGAL, libigl, OpenCASCADE, and Gmsh;
+- develop specialist workflows for robotics, fabrication, structural engineering, BIM, FEA, form finding, timber construction, and more;
+- publish research as documented, tested, and reusable open-source software.
+
+## The ecosystem
+
+COMPAS is an ecosystem of focused packages built around a common data model and plugin architecture.
+
+| Area | Packages and tools |
+|---|---|
+| **Foundation** | [`compas`](https://github.com/compas-dev/compas) |
+| **Geometry processing** | [`compas_cgal`](https://github.com/compas-dev/compas_cgal), [`compas_libigl`](https://github.com/compas-dev/compas_libigl), [`compas_occ`](https://github.com/compas-dev/compas_occ), [`compas_gmsh`](https://github.com/compas-dev/compas_gmsh) |
+| **Visualisation** | [`compas_viewer`](https://github.com/compas-dev/compas_viewer), [`compas_threejs`](https://github.com/compas-dev/compas_threejs), [`compas_notebook`](https://github.com/compas-dev/compas_notebook) |
+| **CAD integration** | Rhino, Grasshopper, and Blender integrations provided by the core framework |
+| **Domain workflows** | [`compas_fab`](https://github.com/compas-dev/compas_fab), [`compas_ifc`](https://github.com/compas-dev/compas_ifc), [`compas_fea2`](https://github.com/compas-dev/compas_fea2), [`compas_slicer`](https://github.com/compas-dev/compas_slicer), and many community extensions |
+| **Developer tooling** | [`compas_package_template`](https://github.com/compas-dev/compas_package_template), [`compas-actions`](https://github.com/compas-dev/compas-actions) |
+
+Explore the packages, dependencies, maintenance status, and development roadmap in **[COMPAS Mission Control](https://compas.dev/mission-control/)**.
+
+## Get started
+
+Install the core library with conda:
 
 ```bash
-pip install compas_framework
+conda create -n compas -c conda-forge compas
+conda activate compas
+python -m compas
 ```
 
-This will install all of the packages of the base framework, except for the binding for OCC (`compas_occ`).
-If you are planning to work with Nurbs and Breps outside of Rhino, you should install `compas_occ` as well.
-
+Or install it with pip:
 ```bash
-conda create -n comaps-dev -c conda-forge compas_occ
-conda activate compas_dev
-pip install compas_framework
+pip install compas
 ```
 
-For more information about the packages of the base framework, check out the documentation of `compas_framework`.
+Continue with the [user guide](https://compas.dev/compas/latest/userguide/) to learn about geometry, data structures, visualization, and working in CAD environments.
+
+## Join the community
+
+COMPAS is developed in the open by researchers, practitioners, and contributors across the AEC community.
+
+* Ask questions and share projects on the [COMPAS Forum](https://forum.compas-framework.org/).
+* Report bugs or propose features in the relevant repository.
+* Read the [contribution guide](https://github.com/compas-dev/compas/blob/main/CONTRIBUTING.md).
+* Use the [package template](https://github.com/compas-dev/compas_package_template) to create an extension.
+* Learn about the [COMPAS Association](https://compas.dev/#/association/) and support the long-term development of the framework.
+
+Whether you are testing a research idea, building a design tool, programming a robot, or developing production software for AEC: **you are welcome here**.
