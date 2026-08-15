@@ -8,11 +8,10 @@
 
 Build reusable computational workflows for architecture, engineering, fabrication, and construction.
 
-
-[![Website](https://img.shields.io/badge/website-compas.dev-0092D2)](https://compas.dev) ·
-[![Documentation](https://img.shields.io/badge/docs-latest-0092D2)](https://compas.dev/compas/latest) ·
-[![Forum](https://img.shields.io/discourse/topics?server=https%3A%2F%2Fforum.compas-framework.org)](https://forum.compas-framework.org) ·
-[![Mission Control](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcompas.dev%2Fmission-control%2Fdata.json&amp;query=%24.repos.length&amp;label=mission%20control&amp;suffix=%20repos&amp;color=0092D2&amp;logo=github&amp;logoColor=white)](https://compas.dev/mission-control)
+[![Website](https://img.shields.io/badge/website-compas.dev-0092D2)](https://compas.dev) 
+[![Documentation](https://img.shields.io/badge/docs-latest-0092D2)](https://compas.dev/compas/latest) 
+[![Mission Control](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcompas.dev%2Fmission-control%2Fdata.json&amp;query=%24.repos.length&amp;label=mission%20control&amp;suffix=%20repos&amp;color=0092D2&amp&amp;logoColor=white)](https://compas.dev/mission-control)
+[![Forum](https://img.shields.io/discourse/topics?server=https%3A%2F%2Fforum.compas-framework.org&amp;label=forum&amp;color=0092D2&amp;logo=discourse&amp;logoColor=white)](https://forum.compas-framework.org) 
 
 </div>
 
