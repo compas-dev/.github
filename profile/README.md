@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://compas.dev/">
-  <img src="https://raw.githubusercontent.com/compas-dev/compas-dev.github.io/main/src/assets/compas_default.png" alt="COMPAS logo" width="360">
+  <img src="https://raw.githubusercontent.com/compas-dev/compas-dev.github.io/main/compas_default.png" alt="COMPAS logo" width="360">
 </a>
 
 ### Open-source computational infrastructure for Architecture, Engineering, Fabrication, and Construction
